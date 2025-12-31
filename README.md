@@ -33,6 +33,11 @@ MegaUpload est né d’un besoin simple :
 Il considère la gestion du firmware et de l’automatisation comme faisant partie intégrante du processus artistique.
 
 ---
+### REMINDER
+
+I'm not a developer nor an engineer but only a creative one. Feel free to educate me on the possible mistakes integrated. Thank you __! :^) 
+
+---
 
 ## Key Features / Fonctionnalités clés
 
