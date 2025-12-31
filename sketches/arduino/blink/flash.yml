@@ -1,0 +1,42 @@
+profiles:
+  brass:
+    boards:
+    - name: test
+      family: arduino
+      method: serial
+      fqbn: test
+      port: test
+  test:
+    boards:
+    - name: test
+      family: arduino
+      method: serial
+      fqbn: test
+      port: test
+    bunnyhop:
+      mode: sequential
+      every: 10.0
+      count: null
+  real:
+    boards:
+    - name: uno_1
+      family: arduino
+      method: serial
+      fqbn: arduino:avr:uno
+      port: /dev/ttyACM0
+    bunnyhop:
+      mode: sequential
+      every: 30.0
+      count: null
+  testuno:
+    boards:
+    - name: arduino_uno
+      family: arduino
+      method: serial
+      fqbn: arduino:avr:uno
+      port: /dev/ttyUSB0
+    bunnyhop:
+      mode: sequential
+      every: 30.0
+      count: null
+active_profile: testuno

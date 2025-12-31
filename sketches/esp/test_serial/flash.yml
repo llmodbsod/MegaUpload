@@ -1,0 +1,8 @@
+boards:
+- name: espp
+  family: esp
+  method: serial
+  chip: esp32
+  port: /dev/ttyUSB0
+  baud: 460800
+  address: '0x1000'

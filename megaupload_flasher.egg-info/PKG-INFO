@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: megaupload-flasher
+Version: 0.1.0
+Summary: Terminal tool to flash Arduino & ESP (serial + OTA) from sketches folders.
+Author-email: redrabbit <you@example.com>
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: esptool<6,>=5
+Requires-Dist: PyYAML<7,>=6
+
+# MegaUpload Flasher
+
+Outil en ligne de commande pour flasher des cartes Arduino et ESP (série + OTA)
+à partir de dossiers de `sketches/`.
+
+## Commandes de base
+
+- `megaupload list` – lister les sketches
+- `megaupload flash-arduino ...`
+- `megaupload flash-esp-serial ...`
+- `megaupload flash-esp-ota ...`

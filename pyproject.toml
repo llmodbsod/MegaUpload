@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "megaupload-flasher"
+version = "0.2.0"
+description = "Creative automation tool to configure, flash, and monitor multiple Arduino and ESP devices for artistic installations."
+readme = "README.md"
+requires-python = ">=3.9"
+
+authors = [
+    { name = "redrabbit", email = "you@example.com" }
+]
+
+keywords = [
+    "arduino",
+    "esp32",
+    "esp8266",
+    "creative-coding",
+    "digital-art",
+    "installation-art",
+    "automation",
+    "iot",
+    "firmware",
+]
+
+dependencies = [
+    "esptool>=5,<6",
+    "PyYAML>=6,<7",
+]
+
+[project.scripts]
+megaupload = "megaupload.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["megaupload"]

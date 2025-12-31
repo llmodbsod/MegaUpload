@@ -1,0 +1,2 @@
+esptool<6,>=5
+PyYAML<7,>=6
